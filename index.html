@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paitkhali High School</title>
+
+  <!-- Bootstrap CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <!-- logo: images/logo.png (আপনি ইচ্ছা করলে এখানে লোগো দিন) -->
+        <img src="images/logo.png" alt="Logo" class="logo me-2" onerror="this.style.display='none'">
+        <div>
+          <div class="school-name">Paitkhali High School</div>
+          <div class="school-slogan">Knowledge • Discipline • Progress</div>
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Academic</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#calendar">Academic Calendar</a></li>
+              <li><a class="dropdown-item" href="#holiday">Holiday</a></li>
+              <li><a class="dropdown-item" href="#result">Result</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#committee">Committee</a></li>
+          <li class="nav-item"><a class="nav-link" href="#notice">Notice</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero / Banner -->
+  <header id="home" class="hero-section d-flex align-items-center">
+    <!-- Banner image: images/banner.jpg -->
+    <div class="overlay"></div>
+    <div class="container text-center text-white hero-content">
+      <h1 class="display-5 fw-bold">স্বাগতম — Paitkhali High School</h1>
+      <p class="lead">মানসম্মত শিক্ষা, দৃষ্টিভঙ্গি ও প্রগতি</p>
+      <a href="#about" class="btn btn-primary btn-lg">আরও জানুন</a>
+    </div>
+  </header>
+
+  <!-- Notice Board -->
+  <section id="notice" class="container my-5">
+    <h2 class="mb-3">Notice Board</h2>
+    <div class="notice-board p-3">
+      <ul id="noticeList" class="mb-0">
+        <li><strong>01 Sep 2025:</strong> ভর্তি চলমান — আবেদন করুন।</li>
+        <li><strong>15 Aug 2025:</strong> এসএসসি পরীক্ষা রুটিন প্রকাশ।</li>
+        <li><strong>10 Jul 2025:</strong> বার্ষিক ক্রীড়া প্রতিযোগিতা সম্পন্ন।</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="container my-5">
+    <h2>About Us</h2>
+    <p>
+      Paitkhali High School প্রতিষ্ঠিত হয়েছে উৎকৃষ্ট মানের শিক্ষাদানের লক্ষ্যে। আমাদের উদ্দেশ্য ছাত্র-ছাত্রীদের সার্বিক উন্নয়ন,
+      নৈতিকতা ও ডিজিটাল যুগে প্রস্তুত করে তোলা।
+    </p>
+
+    <div class="row mt-4">
+      <div class="col-md-6">
+        <h5>Vision</h5>
+        <p>আন্তর্জাতিক মানসম্পন্ন শিক্ষার মাধ্যমে সমাজগঠনে অবদান রাখা।</p>
+      </div>
+      <div class="col-md-6">
+        <h5>Mission</h5>
+        <ul>
+          <li>গুণগত শিক্ষার প্রসার।</li>
+          <li>শৃঙ্খলা ও মানবিক মূল্যবোধ প্রদান।</li>
+          <li>উন্নত অবকাঠামো সরবরাহ।</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Committee -->
+ <section id="committee" class="container my-5">
+  <h2 class="mb-4">School Committee & Teachers</h2>
+  
+  <div class="row g-4">
+    <!-- Headmaster -->
+    <div class="col-md-4 text-center">
+      <img src="images/headmaster.jpg" class="rounded-circle img-fluid shadow" width="160" height="160" alt="Headmaster">
+      <h5 class="mt-3">Mr. ABC</h5>
+      <p class="text-muted">Headmaster</p>
+      <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#headmasterModal">View Details</button>
+    </div>
+
+    <!-- Teacher Example -->
+    <div class="col-md-4 text-center">
+      <img src="images/teacher1.jpg" class="rounded-circle img-fluid shadow" width="160" height="160" alt="Teacher">
+      <h5 class="mt-3">Mrs. XYZ</h5>
+      <p class="text-muted">Assistant Teacher</p>
+      <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#teacher1Modal">View Details</button>
+    </div>
+
+    <!-- Committee Member Example -->
+    <div class="col-md-4 text-center">
+      <img src="images/member1.jpg" class="rounded-circle img-fluid shadow" width="160" height="160" alt="Member">
+      <h5 class="mt-3">Mr. DEF</h5>
+      <p class="text-muted">Committee Member</p>
+      <button class="btn btn-sm btn-primary" data-bs-toggle="modal" data-bs-target="#member1Modal">View Details</button>
+    </div>
+  </div>
+</section>
+
+<!-- Headmaster Modal -->
+<div class="modal fade" id="headmasterModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+      <div class="modal-header">
+        <h5 class="modal-title">Headmaster Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body d-flex align-items-center">
+        <img src="images/headmaster.jpg" class="rounded-circle me-3" width="120" alt="Headmaster">
+        <div>
+          <h5>Mr. ABC</h5>
+          <p>📞 017XXXXXXXX</p>
+          <p>🏠 Paitkhali, Your District, Bangladesh</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Teacher Modal -->
+<div class="modal fade" id="teacher1Modal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+      <div class="modal-header">
+        <h5 class="modal-title">Teacher Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body d-flex align-items-center">
+        <img src="images/teacher1.jpg" class="rounded-circle me-3" width="120" alt="Teacher">
+        <div>
+          <h5>Mrs. XYZ</h5>
+          <p>📞 018XXXXXXXX</p>
+          <p>🏠 Paitkhali, Your District</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Committee Member Modal -->
+<div class="modal fade" id="member1Modal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content p-3">
+      <div class="modal-header">
+        <h5 class="modal-title">Committee Member Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body d-flex align-items-center">
+        <img src="images/member1.jpg" class="rounded-circle me-3" width="120" alt="Member">
+        <div>
+          <h5>Mr. DEF</h5>
+          <p>📞 019XXXXXXXX</p>
+          <p>🏠 Paitkhali, Your District</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Academic Sections -->
+  <section id="calendar" class="container my-5">
+    <h2>Academic Calendar</h2>
+    <p>Academic calendar এখানে PDF অথবা টেবিল আকারে যুক্ত করুন।</p>
+  </section>
+
+  <section id="holiday" class="container my-5">
+    <h2>Holiday List</h2>
+    <p>একাডেমিক ছুটির তালিকা এখানে দিন।</p>
+  </section>
+
+  <section id="result" class="container my-5">
+    <h2>Result</h2>
+    <p>পরীক্ষার ফলাফল PDF বা ডাউনলোড লিংক এখানে যুক্ত করুন।</p>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="container my-5">
+    <h2>Gallery</h2>
+    <div class="row">
+      <div class="col-md-4 mb-3"><img src="images/gallery1.jpg" class="img-fluid rounded" alt="Gallery 1" onerror="this.style.display='none'"></div>
+      <div class="col-md-4 mb-3"><img src="images/gallery2.jpg" class="img-fluid rounded" alt="Gallery 2" onerror="this.style.display='none'"></div>
+      <div class="col-md-4 mb-3"><img src="images/gallery3.jpg" class="img-fluid rounded" alt="Gallery 3" onerror="this.style.display='none'"></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container my-5">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> Paitkhali, [Your District], Bangladesh</p>
+    <p><strong>Phone:</strong> +8801XXXXXXXXX</p>
+    <p><strong>Email:</strong> info@paitkhalihighschool.com</p>
+
+    <!-- Google Map embed: আপনার স্কুলের ঠিকানার embed link দিন -->
+    <div class="map-responsive mt-3">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-4 custom-footer">
+    <div class="container">
+      <p class="mb-1">&copy; <span id="year"></span> Paitkhali High School. All Rights Reserved.</p>
+      <p class="mb-0">Developed by [Your Name]</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS (bundle includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>

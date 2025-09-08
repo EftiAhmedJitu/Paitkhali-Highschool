@@ -1,0 +1,98 @@
+/* style.css */
+
+/* Basic font-family */
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  color: #222;
+  background: #fff;
+}
+
+/* Navbar color */
+.custom-navbar {
+  background-color: #003366; /* পরিবর্তন করে আপনার পছন্দের রঙ দিন */
+}
+
+/* Logo sizing */
+.logo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* School name & slogan */
+.school-name {
+  font-weight: 700;
+  font-size: 18px;
+  color: #fff;
+}
+.school-slogan {
+  font-size: 12px;
+  color: #cfe2ff;
+}
+
+/* Hero / Banner */
+.hero-section {
+  position: relative;
+  min-height: 380px;
+  background-image: url('images/banner.jpg'); /* images/banner.jpg বসান (আপনার ছবি) */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+.hero-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* Notice board */
+.notice-board {
+  background: #f8f9fa;
+  border-left: 6px solid #003366;
+  border-radius: 4px;
+}
+
+/* Cards & sections */
+section h2 {
+  color: #003366;
+  margin-bottom: 16px;
+}
+
+/* Footer */
+.custom-footer {
+  background: #003366;
+  color: #fff;
+  margin-top: 40px;
+}
+.custom-footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Responsive map */
+.map-responsive {
+  overflow: hidden;
+  padding-bottom: 56.25%;
+  position: relative;
+  height: 0;
+}
+.map-responsive iframe {
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  border: 0;
+}
+
+/* Small screens tweaks */
+@media (max-width: 576px) {
+  .logo { width: 48px; height: 48px; }
+  .school-name { font-size: 16px; }
+}
